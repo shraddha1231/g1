@@ -28,10 +28,10 @@ dependencies {
     // Use JUnit test framework
     testImplementation 'junit:junit:4.12'
 }
-
+application {
 // Define the main class for the application
 mainClassName = 'App'
-
+}
 task hello{
 doLast{
 println("Hello");
