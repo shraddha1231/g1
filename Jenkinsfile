@@ -9,7 +9,7 @@ pipeline{
 		stage('Checkout'){
 		
 		steps{
-			git branch :'master',url:''
+			git branch :'master',url:'https://github.com/shraddha1231/g1.git'
 		}
 	  }
 	  
